@@ -1,4 +1,4 @@
-# Text4Shell PoC — Changelog
+# Text4Shell PoC
 
 A Python 3 PoC for the Text4Shell (CVE-2022-42889) vulnerability, targeting
 Apache Commons Text's `${script:...}` interpolation sink.
