@@ -12,7 +12,7 @@ Apache Commons Text's `${script:...}` interpolation sink.
   and IPv6 literals (`[::1]:port`). Host and port are parsed separately instead of
   being passed verbatim to `HTTPConnection`.
 - **Configurable port** — reads from the target string, a 4th CLI argument, or
-  defaults to `8080` (was hard-coded to `8080`).
+  defaults to `8080`.
 - **Correct `Host` header** — appends `:<port>` when the port is not `80`.
 
 ### Request
